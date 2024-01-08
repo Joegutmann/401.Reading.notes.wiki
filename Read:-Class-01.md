@@ -12,4 +12,4 @@ We will most likely be covering policies.
 
 - Foundation, Execeution, and Proof. What we do, how we are doing it, and evidence it was done.
 
-## I would like to learn more about SOC 2 and other methods like it.
+### I would like to learn more about SOC 2 and other methods like it.
