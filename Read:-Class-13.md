@@ -13,3 +13,5 @@ Explain to your manager why your organization might benefit from implementing a 
 - It wil help protect from attacks, will enable load balancing to increase our availability, can decrease load on the server by decrypting SSL coms, and can ache content to increase speeds.
 
 ### I want to learn more about splunk. So far I am very interested in the area, and will be diving in further. 
+
+- Resources: https://www.cloudflare.com/learning/cdn/glossary/reverse-proxy/
