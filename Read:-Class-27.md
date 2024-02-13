@@ -6,7 +6,7 @@ Diving deeper into powershell vulnerabilities.
 
 ### What are some of the APT groups that have been known to use PS Empire and into which step of the Cyber Kill Chain does the use of PS Empire fall?
 
-- PS Empire seems to have been very popular with APT entities. Hades, Fin7, Trickbot, and more utilized the framework of PSE. 
+- PS Empire seems to have been very popular with APT entities. Hades, Fin7, Trickbot, and more utilized the framework of PSE. I think it would fall along several of the stages of the kill chain. At minimal it would fit among C2 and Actions/objectives with the ability to do more. It sounds like if you wanted to, you could let this sit on their network for an extended time and exfiltrate data, potentially alter, and then whenever desired move onto the final stages. A pretty useful tool for actions on both sides.
 
 ### What are the four main components needed to pull off an attack using PS Empire?
 
